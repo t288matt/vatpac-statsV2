@@ -1,5 +1,5 @@
 # Runtime dependencies only, pinned to the versions the unit tests run against.
-httpx==0.28.1
+httpx==0.29.0
 psycopg[binary]==3.3.9
 psycopg_pool==3.3.3
 shapely==2.2.0
